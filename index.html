@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Trace GO Destek ve Gizlilik Politikası</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        :root {
+            --bg-color: #121212;
+            --container-bg: #1e1e1e;
+            --text-color: #e0e0e0;
+            --heading-color: #6666c6;
+            --border-color: #333;
+            --shadow-color: rgba(0, 0, 0, 0.3);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: var(--container-bg);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px var(--shadow-color);
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        h1, h2, h3 {
+            color: var(--heading-color);
+            font-weight: 600;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            margin-top: 30px;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 5px;
+        }
+
+        p {
+            margin: 15px 0;
+        }
+
+        a {
+            color: var(--heading-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #4a4a9c;
+            text-decoration: underline;
+        }
+
+        .contact-info {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: #2a2a2a;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+        }
+
+        .contact-info p {
+            font-size: 1.1em;
+            margin: 5px 0;
+        }
+        
+        hr {
+            border-color: var(--border-color);
+        }
+
+        .language-toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: var(--container-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 5px 10px;
+            cursor: pointer;
+            font-size: 0.9em;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+        .language-toggle:hover {
+            background-color: #2a2a2a;
+        }
+    </style>
+</head>
+<body>
+    <div class="language-toggle" onclick="toggleLanguage()">TR / EN</div>
+    <div class="container">
+        <h1 data-lang-key="title">Pet Trace GO Destek</h1>
+        <div class="contact-info">
+            <p data-lang-key="contact-intro">Uygulamamızla ilgili herhangi bir sorun, soru veya geri bildiriminiz için lütfen bizimle iletişime geçin.</p>
+            <p><strong data-lang-key="contact-email-label">E-posta:</strong> <a href="mailto:sahin.karahan@hotmail.com">sahin.karahan@hotmail.com</a></p>
+        </div>
+
+        <p><span data-lang-key="privacy-policy-link-text1">Bu uygulama hakkında daha fazla bilgi edinmek için</span> <strong><a href="#gizlilik" data-lang-key="privacy-policy-link-text2">Gizlilik Politikamızı</a></strong> <span data-lang-key="privacy-policy-link-text3">inceleyebilirsiniz.</span></p>
+
+        <hr>
+
+        <h2 id="gizlilik" data-lang-key="privacy-policy-heading">Gizlilik Politikası</h2>
+        <div id="content">
+            <p data-lang-key="privacy-policy-intro">"Pet Trace GO (bundan sonra "Pet Trace GO," "biz" veya "bizim" olarak anılacaktır) gizliliğinize saygı duyar ve Hizmetlerimizi kullanırken bize sağladığınız kişisel bilgileri korumaya kararlıdır. Bu Gizlilik Politikası hangi verileri topladığımızı, neden topladığımızı ve bunlarla ne yaptığımızı anlamanıza yardımcı olacaktır. Lütfen dikkatle okumak için zaman ayırın.</p>
+
+            <h3 data-lang-key="section1-title">1. Veritabanının Sahipliği</h3>
+            <p data-lang-key="section1-content">Uygulama aracılığıyla bize sağladığınız tüm kişisel bilgilerin Pet Trace GO'ya ait bir veritabanında işlendiğini bildirmek isteriz. Hizmet, Türkiye merkezli bir şirket olan Pet Trace GO tarafından sağlanmaktadır.</p>
+
+            <h3 data-lang-key="section2-title">2. Sizden Hangi Kişisel Bilgileri Topladığımız</h3>
+            <p data-lang-key="section2-1-content">2.1. Bu Politikada açıklanan yöntemlerden herhangi birini kullanarak bize sağlamadığınız sürece herhangi bir kişisel bilgi toplamayız. Bu bilgileri doğrudan Hizmetlerimiz aracılığıyla sağlayabilirsiniz. Bize kişisel bilgilerinizi (örn. ad, e-posta adresi, posta adresi, fotoğraf) sağlamaya karar verirseniz, yalnızca taleplerinizi ve meşru iş hedeflerimizi yerine getirmek için gerekli bilgileri toplarız. İstendiğinde kişisel bilgilerinizi açıklamayı reddederseniz, Hizmetlerin belirli alanlarına (ürün satın alma veya satma gibi) erişemeyebilirsiniz.</p>
+            <p data-lang-key="section2-2-content">2.2. Uygulamayı kullanarak, Pet Trace GO'nun konumunuzu kaydetmek ve yayınlamak ve yakınlardaki kullanıcılara ürünler sunmak için mobil cihazınız aracılığıyla coğrafi konumunuza erişmesine izin verirsiniz. Ayrıca, Pet Trace GO'nun kimliğinizi doğrulamak için telefon numaranızı, cihaz IMEI'nizi ve seri numaranızı toplamasına izin verirsiniz. Ayrıca sosyal medya, Facebook reklamları, haber bültenleri ve diğer medya kanallarında ücretsiz kullanım dahil olmak üzere reklam amaçlı Pet Trace GO tarafından yüklenen fotoğrafların veya diğer bilgilerin (ad ve konum dahil) tüm potansiyel kullanımlarına rıza gösterirsiniz. Bu bilgiler kaydedilebilir ve yayınlanabilir, ancak kullanıcı tarafından mobil cihazındaki gizlilik ayarları bölümü aracılığıyla istediği zaman iptal edilebilir. Ancak bu, Pet Trace GO tarafından sağlanan Uygulamayı ve Hizmetleri kullanma becerinizi etkileyebilir.</p>
+            <p data-lang-key="section2-3-content">2.3. Uygulamamızı indirdiyseniz, cihazınızın modeli, işletim sistemi, sürüm, yazılım, dosya adları ve sürümleri, tercih edilen dil, cihaz kimliği (UDI), reklam kimliği, seri numarası, cihaz hareketi verileri ve operatör bilgileri gibi bilgileri toplayabiliriz.</p>
+
+            <h3 data-lang-key="section3-title">3. Üyelik ve Kayıt</h3>
+            <p data-lang-key="section3-1-content">3.1. Uygulama ve web sitesi aracılığıyla erişilebilir kılmak için sizden profil resmi, ad, soyad ve e-posta adresi gibi bilgiler isteyeceğiz. Hizmetlerin belirli alanlarını misafir olarak ziyaret edebilir ve anonim kalabilirsiniz; ancak kayıt olmadan tüm içeriğe ve özelliklere erişiminiz olmayacaktır.</p>
+            <p data-lang-key="section3-2-content">3.2. Bize bilgilerinizi sağlayarak, bilgilerin doğru, güncel olduğunu ve kimliğinizle uyumlu olduğunu ve bunları yayınlama hakkınız olduğunu garanti edersiniz. Uygulama içindeki formlarda isteğe bağlı olarak gösterilmeyen herhangi bir bilgi, Pet Trace GO ile aktif bir ilişki sürdürmek için zorunludur.</p>
+
+            <h3 data-lang-key="section4-title">4. Sizden Hangi Kişisel Olmayan Bilgileri Topladığımız</h3>
+            <p data-lang-key="section4-1-content">4.1. Pek çok durumda, Pet Trace GO Hizmetin kullanımınız hakkında kişisel olmayan bilgileri otomatik olarak toplar. Pet Trace GO, kullandığınız işletim sistemi, İnternet Servis Sağlayıcınızın alan adı ve Siteler veya Uygulama'dan "tıklama akışı" verileri gibi bilgileri toplayabilir.</p>
+
+            <h3 data-lang-key="section5-title">5. Bize Sağladığınız Bilgilere Nasıl Erişebilir, Silebilir veya Değiştirebilirsiniz</h3>
+            <p data-lang-key="section5-1-content">5.1. Burada verilen adresten veya e-postadan Pet Trace GO'ya yazılı talepte bulunarak kişisel bilgilerinize erişebilir, düzeltebilir, silebilir veya işlenmesine itiraz edebilirsiniz: <a href="mailto:sahin.karahan@hotmail.com">sahin.karahan@hotmail.com</a></p>
+            <p data-lang-key="section5-2-content">5.2. Talebinizi tam olarak işleyebilmek için, lütfen kişisel bilgilerinizi (kimliğinizi doğrulamak için ad, soyad, posta adresi, telefon numarası, e-posta adresi ve diğer sözleşme detayları ile gerekli herhangi bir iletişim bilgisi) ve kimlik kartınızın veya fotoğraflı kimliğin bir kopyasını sağlayın. Sizinle tüm iletişim en yüksek düzeyde dikkat ve gizlilik ile gerçekleştirilecektir.</p>
+
+            <h3 data-lang-key="section6-title">6. Politikadaki Değişikliklerin Bildirimi</h3>
+            <p data-lang-key="section6-content">Pet Trace GO, kayıtlı kullanıcıları e-posta yoluyla bilgilendirerek veya yeni Politikayı uygulayarak ve Hizmetler içinde yayınlayarak bu Politikayı istediği zaman değiştirme hakkını saklı tutar. Politikada yapılan herhangi bir değişiklik yayınlanır yayınlanmaz yürürlüğe girer ve değişiklikler yayınlandıktan sonra Pet Trace GO'nun herhangi bir Hizmetini kullanmaya devam etmek, yeni Politikayı kabul ettiğiniz ve buna uymayı kabul ettiğiniz anlamına gelir.</p>
+        </div>
+    </div>
+
+    <script>
+        const translations = {
+            tr: {
+                title: 'Pet Trace GO Destek',
+                'contact-intro': 'Uygulamamızla ilgili herhangi bir sorun, soru veya geri bildiriminiz için lütfen bizimle iletişime geçin.',
+                'contact-email-label': 'E-posta:',
+                'privacy-policy-link-text1': 'Bu uygulama hakkında daha fazla bilgi edinmek için',
+                'privacy-policy-link-text2': 'Gizlilik Politikamızı',
+                'privacy-policy-link-text3': 'inceleyebilirsiniz.',
+                'privacy-policy-heading': 'Gizlilik Politikası',
+                'privacy-policy-intro': '"Pet Trace GO (bundan sonra "Pet Trace GO," "biz" veya "bizim" olarak anılacaktır) gizliliğinize saygı duyar ve Hizmetlerimizi kullanırken bize sağladığınız kişisel bilgileri korumaya kararlıdır. Bu Gizlilik Politikası hangi verileri topladığımızı, neden topladığımızı ve bunlarla ne yaptığımızı anlamanıza yardımcı olacaktır. Lütfen dikkatle okumak için zaman ayırın.',
+                'section1-title': '1. Veritabanının Sahipliği',
+                'section1-content': 'Uygulama aracılığıyla bize sağladığınız tüm kişisel bilgilerin Pet Trace GO\'ya ait bir veritabanında işlendiğini bildirmek isteriz. Hizmet, Türkiye merkezli bir şirket olan Pet Trace GO tarafından sağlanmaktadır.',
+                'section2-title': '2. Sizden Hangi Kişisel Bilgileri Topladığımız',
+                'section2-1-content': '2.1. Bu Politikada açıklanan yöntemlerden herhangi birini kullanarak bize sağlamadığınız sürece herhangi bir kişisel bilgi toplamayız. Bu bilgileri doğrudan Hizmetlerimiz aracılığıyla sağlayabilirsiniz. Bize kişisel bilgilerinizi (örn. ad, e-posta adresi, posta adresi, fotoğraf) sağlamaya karar verirseniz, yalnızca taleplerinizi ve meşru iş hedeflerimizi yerine getirmek için gerekli bilgileri toplarız. İstendiğinde kişisel bilgilerinizi açıklamayı reddederseniz, Hizmetlerin belirli alanlarına (ürün satın alma veya satma gibi) erişemeyebilirsiniz.',
+                'section2-2-content': '2.2. Uygulamayı kullanarak, Pet Trace GO\'nun konumunuzu kaydetmek ve yayınlamak ve yakınlardaki kullanıcılara ürünler sunmak için mobil cihazınız aracılığıyla coğrafi konumunuza erişmesine izin verirsiniz. Ayrıca, Pet Trace GO\'nun kimliğinizi doğrulamak için telefon numaranızı, cihaz IMEI\'nizi ve seri numaranızı toplamasına izin verirsiniz. Ayrıca sosyal medya, Facebook reklamları, haber bültenleri ve diğer medya kanallarında ücretsiz kullanım dahil olmak üzere reklam amaçlı Pet Trace GO tarafından yüklenen fotoğrafların veya diğer bilgilerin (ad ve konum dahil) tüm potansiyel kullanımlarına rıza gösterirsiniz. Bu bilgiler kaydedilebilir ve yayınlanabilir, ancak kullanıcı tarafından mobil cihazındaki gizlilik ayarları bölümü aracılığıyla istediği zaman iptal edilebilir. Ancak bu, Pet Trace GO tarafından sağlanan Uygulamayı ve Hizmetleri kullanma becerinizi etkileyebilir.',
+                'section2-3-content': '2.3. Uygulamamızı indirdiyseniz, cihazınızın modeli, işletim sistemi, sürüm, yazılım, dosya adları ve sürümleri, tercih edilen dil, cihaz kimliği (UDI), reklam kimliği, seri numarası, cihaz hareketi verileri ve operatör bilgileri gibi bilgileri toplayabiliriz.',
+                'section3-title': '3. Üyelik ve Kayıt',
+                'section3-1-content': '3.1. Uygulama ve web sitesi aracılığıyla erişilebilir kılmak için sizden profil resmi, ad, soyad ve e-posta adresi gibi bilgiler isteyeceğiz. Hizmetlerin belirli alanlarını misafir olarak ziyaret edebilir ve anonim kalabilirsiniz; ancak kayıt olmadan tüm içeriğe ve özelliklere erişiminiz olmayacaktır.',
+                'section3-2-content': '3.2. Bize bilgilerinizi sağlayarak, bilgilerin doğru, güncel olduğunu ve kimliğinizle uyumlu olduğunu ve bunları yayınlama hakkınız olduğunu garanti edersiniz. Uygulama içindeki formlarda isteğe bağlı olarak gösterilmeyen herhangi bir bilgi, Pet Trace GO ile aktif bir ilişki sürdürmek için zorunludur.',
+                'section4-title': '4. Sizden Hangi Kişisel Olmayan Bilgileri Topladığımız',
+                'section4-1-content': '4.1. Pek çok durumda, Pet Trace GO Hizmetin kullanımınız hakkında kişisel olmayan bilgileri otomatik olarak toplar. Pet Trace GO, kullandığınız işletim sistemi, İnternet Servis Sağlayıcınızın alan adı ve Siteler veya Uygulama\'dan "tıklama akışı" verileri gibi bilgileri toplayabilir.',
+                'section5-title': '5. Bize Sağladığınız Bilgilere Nasıl Erişebilir, Silebilir veya Değiştirebilirsiniz',
+                'section5-1-content': '5.1. Burada verilen adresten veya e-postadan Pet Trace GO\'ya yazılı talepte bulunarak kişisel bilgilerinize erişebilir, düzeltebilir, silebilir veya işlenmesine itiraz edebilirsiniz: ',
+                'section5-2-content': '5.2. Talebinizi tam olarak işleyebilmek için, lütfen kişisel bilgilerinizi (kimliğinizi doğrulamak için ad, soyad, posta adresi, telefon numarası, e-posta adresi ve diğer sözleşme detayları ile gerekli herhangi bir iletişim bilgisi) ve kimlik kartınızın veya fotoğraflı kimliğin bir kopyasını sağlayın. Sizinle tüm iletişim en yüksek düzeyde dikkat ve gizlilik ile gerçekleştirilecektir.',
+                'section6-title': '6. Politikadaki Değişikliklerin Bildirimi',
+                'section6-content': 'Pet Trace GO, kayıtlı kullanıcıları e-posta yoluyla bilgilendirerek veya yeni Politikayı uygulayarak ve Hizmetler içinde yayınlayarak bu Politikayı istediği zaman değiştirme hakkını saklı tutar. Politikada yapılan herhangi bir değişiklik yayınlanır yayınlanmaz yürürlüğe girer ve değişiklikler yayınlandıktan sonra Pet Trace GO\'nun herhangi bir Hizmetini kullanmaya devam etmek, yeni Politikayı kabul ettiğiniz ve buna uymayı kabul ettiğiniz anlamına gelir.'
+            },
+            en: {
+                title: 'Pet Trace GO Support',
+                'contact-intro': 'For any issues, questions, or feedback regarding our app, please contact us.',
+                'contact-email-label': 'Email:',
+                'privacy-policy-link-text1': 'To learn more about this app, you can review our',
+                'privacy-policy-link-text2': 'Privacy Policy',
+                'privacy-policy-link-text3': '',
+                'privacy-policy-heading': 'Privacy Policy',
+                'privacy-policy-intro': '"Pet Trace GO (hereinafter referred to as "Pet Trace GO," "we," or "us") respects your privacy and is committed to protecting the personal information you provide to us when using our Services. This Privacy Policy will help you understand what data we collect, why we collect it, and what we do with it. Please take the time to read it carefully.',
+                'section1-title': '1. Ownership of the Database',
+                'section1-content': 'We would like to inform you that all personal information you provide to us through the Application is processed in a database owned by Pet Trace GO. The service is provided by Pet Trace GO, a company based in Turkey.',
+                'section2-title': '2. What Personal Information We Collect from You',
+                'section2-1-content': '2.1. We do not collect any personal information unless you provide it to us using any of the methods described in this Policy. You may provide this information directly through our Services. If you decide to provide us with your personal information (e.g., name, email address, mailing address, photo), we will only collect the information necessary to fulfill your requests and our legitimate business objectives. If you refuse to disclose your personal information when requested, you may not be able to access certain areas of the Services (such as buying or selling products).',
+                'section2-2-content': '2.2. By using the Application, you allow Pet Trace GO to access your geolocation via your mobile device to record and publish your location and offer products to nearby users. You also allow Pet Trace GO to collect your phone number, device IMEI, and serial number to verify your identity. Furthermore, you consent to all potential uses of photos or other information (including name and location) uploaded by Pet Trace GO for advertising purposes, including free use on social media, Facebook ads, newsletters, and other media channels. This information can be recorded and published but can be canceled at any time by the user via the privacy settings section on their mobile device. However, this may affect your ability to use the Application and Services provided by Pet Trace GO.',
+                'section2-3-content': '2.3. If you have downloaded our app, we may collect information such as your device model, operating system, version, software, file names and versions, preferred language, device ID (UDI), advertising ID, serial number, device movement data, and carrier information.',
+                'section3-title': '3. Membership and Registration',
+                'section3-1-content': '3.1. To make the Application and website accessible, we will ask you for information such as a profile picture, name, last name, and email address. You can visit certain areas of the Services as a guest and remain anonymous; however, you will not have access to all content and features without registration.',
+                'section3-2-content': '3.2. By providing us with your information, you guarantee that the information is accurate, up-to-date, consistent with your identity, and that you have the right to publish it. Any information not optionally displayed in the forms within the Application is mandatory to maintain an active relationship with Pet Trace GO.',
+                'section4-title': '4. What Non-Personal Information We Collect from You',
+                'section4-1-content': '4.1. In many cases, Pet Trace GO automatically collects non-personal information about your use of the Service. Pet Trace GO may collect information such as the operating system you are using, the domain name of your Internet Service Provider, and "clickstream" data from the Sites or the Application.',
+                'section5-title': '5. How You Can Access, Delete, or Change the Information You Provide to Us',
+                'section5-1-content': '5.1. You can access, correct, delete, or object to the processing of your personal information by making a written request to Pet Trace GO at the address or email provided here: ',
+                'section5-2-content': '5.2. To fully process your request, please provide your personal information (name, last name, mailing address, phone number, email address, and any other contact details necessary to verify your identity) and a copy of your ID card or photo ID. All communication with you will be conducted with the highest level of care and confidentiality.',
+                'section6-title': '6. Notification of Changes to the Policy',
+                'section6-content': 'Pet Trace GO reserves the right to change this Policy at any time by notifying registered users via email or by implementing and publishing the new Policy within the Services. Any changes made to the Policy take effect as soon as they are published, and your continued use of any of Pet Trace GO\'s Services after the changes are published means you accept and agree to comply with the new Policy.'
+            }
+        };
+
+        let currentLang = 'tr';
+
+        function updateContent() {
+            const elements = document.querySelectorAll('[data-lang-key]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-lang-key');
+                if (translations[currentLang][key]) {
+                    el.innerHTML = translations[currentLang][key];
+                }
+            });
+            document.documentElement.lang = currentLang;
+        }
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'tr' ? 'en' : 'tr';
+            updateContent();
+        }
+
+        document.addEventListener('DOMContentLoaded', updateContent);
+    </script>
+</body>
+</html>
